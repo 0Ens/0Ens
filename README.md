@@ -1,14 +1,16 @@
 # Enes Erul
 
-Software Engineering student at Near East University, looking for a place to do my mandatory internship. I lean towards backend and also really enjoy building mobile apps with Expo.
+Software Engineering student at Near East University, focused on backend development with Python, Node.js and PostgreSQL. I build with Claude Code: I plan first, then check the result with tests and code reviews.
+
+Open to junior backend roles and a mandatory summer internship.
 
 [Personal page](https://0ens.github.io/development-04-html-css-temelleri/) · [LinkedIn](https://www.linkedin.com/in/enes-erul/)
 
 ## Projects
 
+- **[Student Exam Tracker](https://student-exam-tracker-two.vercel.app/login)**:A course team project with an Express API, PostgreSQL and a React client, covered by 209 automated tests.
+- **[Beauty Center Booking](https://beauty-center-booking-five.vercel.app/)**: A booking site with an admin panel, built with Next.js and Supabase. The database itself prevents double bookings.
 - **[Guestbook](https://github.com/0Ens/development-10-deployment-ve-docker)**: Deployed with Vercel, Render and Turso; I wrote a Dockerfile for the API and set up CI that runs the tests on every push. [Live](https://development-10-deployment-ve-docker.vercel.app)
-- **[Engellerden Kaçma](https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game)**: A 3-lane obstacle-dodging game written in TypeScript and HTML Canvas, published on itch.io. [Play](https://eneserul.itch.io/engellerden-kacma)
-- **[Weather App](https://github.com/0Ens/development-11-rol-turu-mobile)**: An Expo (React Native) app that shows current weather from Open-Meteo and saves the city list on the phone.
 - **[Notes API](https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri)**: Added password storage with bcrypt, JWT sessions and per-user note ownership.
-- **[Weather Forecast](https://github.com/0Ens/development-05-javascript-dom-fetch)**: A browser app that shows a 5-day forecast for a searched city and handles loading and error states.
 - **[Data Structures](https://github.com/0Ens/swe101-development-02-veri-yapilari-algoritmik-dusunme)**: Improved an AI-written O(n×m) function to O(n+m) with a Set and measured about a 39x speedup on 10,000-item lists.
+- **[Engellerden Kaçma](https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game)**: A 3-lane obstacle-dodging game written in TypeScript and HTML Canvas, published on itch.io. [Play](https://eneserul.itch.io/engellerden-kacma)
