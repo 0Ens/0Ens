@@ -1,6 +1,8 @@
 # Enes Erul
 
-Software Engineering student at Near East University. Backend. Open to junior roles and internships.
+Software Engineering student at Near East University, focused on backend development with Python, Node.js and PostgreSQL. I build with Claude Code: I plan first, then check the result with tests and code reviews.
+
+Open to junior backend roles and a mandatory summer internship.
 
 [Personal page](https://0ens.github.io/development-04-html-css-temelleri/) · [LinkedIn](https://www.linkedin.com/in/enes-erul/)
 
